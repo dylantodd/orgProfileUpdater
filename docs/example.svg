@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-labelledby="title desc">
+  <title id="title">14-day sample of project activity</title>
+  <desc id="desc">Fictional data. Each block represents one commit. Of 48 commits, 18 came from public repositories and 30 from private ones. Week one had 22 commits and week two had 26.</desc>
+  <rect width="920" height="300" rx="16" fill="#102327"/>
+  <g font-family="Arial, sans-serif" fill="#f9f6ec">
+    <text x="44" y="59" font-family="monospace" font-size="26" letter-spacing="2" fill="#bed4ce">14-DAY SAMPLE</text>
+    <text x="40" y="148" font-size="88" font-weight="bold" letter-spacing="-4">48<tspan dx="15" font-size="51" letter-spacing="-2">commits</tspan></text>
+    <g font-size="30">
+      <rect x="45" y="184" width="23" height="17" fill="#77e7c1"/>
+      <text x="84" y="203">18 public</text>
+      <rect x="45" y="230" width="23" height="17" rx="8.5" fill="#ffb777"/>
+      <text x="84" y="249">30 private</text>
+    </g>
+    <g font-size="24" text-anchor="middle" letter-spacing="2" fill="#bed4ce" font-family="monospace">
+      <text x="519" y="252">WEEK 1</text>
+      <text x="763" y="252">WEEK 2</text>
+    </g>
+  </g>
+  <path d="M414 218h211m33 0h211" stroke="#708889" stroke-width="2"/>
+  <g fill="#77e7c1">
+    <title>Public commits</title>
+    <rect x="414" y="185" width="23" height="17"/>
+    <rect x="445" y="185" width="23" height="17"/>
+    <rect x="507" y="185" width="23" height="17"/>
+    <rect x="507" y="163" width="23" height="17"/>
+    <rect x="507" y="141" width="23" height="17"/>
+    <rect x="538" y="185" width="23" height="17"/>
+    <rect x="538" y="163" width="23" height="17"/>
+    <rect x="569" y="185" width="23" height="17"/>
+    <rect x="569" y="163" width="23" height="17"/>
+    <rect x="658" y="185" width="23" height="17"/>
+    <rect x="720" y="185" width="23" height="17"/>
+    <rect x="720" y="163" width="23" height="17"/>
+    <rect x="751" y="185" width="23" height="17"/>
+    <rect x="782" y="185" width="23" height="17"/>
+    <rect x="782" y="163" width="23" height="17"/>
+    <rect x="813" y="185" width="23" height="17"/>
+    <rect x="813" y="163" width="23" height="17"/>
+    <rect x="844" y="185" width="23" height="17"/>
+  </g>
+  <g fill="#ffb777">
+    <title>Private commits</title>
+    <rect x="414" y="163" width="23" height="17" rx="8.5"/>
+    <rect x="445" y="163" width="23" height="17" rx="8.5"/>
+    <rect x="445" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="507" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="507" y="97" width="23" height="17" rx="8.5"/>
+    <rect x="538" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="538" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="569" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="569" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="569" y="97" width="23" height="17" rx="8.5"/>
+    <rect x="569" y="75" width="23" height="17" rx="8.5"/>
+    <rect x="569" y="53" width="23" height="17" rx="8.5"/>
+    <rect x="600" y="185" width="23" height="17" rx="8.5"/>
+    <rect x="658" y="163" width="23" height="17" rx="8.5"/>
+    <rect x="658" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="658" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="689" y="185" width="23" height="17" rx="8.5"/>
+    <rect x="689" y="163" width="23" height="17" rx="8.5"/>
+    <rect x="720" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="782" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="782" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="782" y="97" width="23" height="17" rx="8.5"/>
+    <rect x="782" y="75" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="141" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="119" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="97" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="75" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="53" width="23" height="17" rx="8.5"/>
+    <rect x="813" y="31" width="23" height="17" rx="8.5"/>
+    <rect x="844" y="163" width="23" height="17" rx="8.5"/>
+  </g>
+</svg>
